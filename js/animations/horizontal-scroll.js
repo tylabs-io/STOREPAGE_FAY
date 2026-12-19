@@ -5,7 +5,7 @@ const CURATOR_PICKS = [
         index: '01',
         label: 'LAUNDRY // OPEN-BOX',
         title: '$50 off each individual unit',
-        detail: 'Open-box washers and dryers receive $50 OFF per individual unit. Select single washers may receive a complimentary 3-year warranty upgrade.',
+        detail: 'Open-box washers and dryers receive $50 OFF per individual unit.',
         metric: '$50 OFF',
         accent: '#EF4444'
     },

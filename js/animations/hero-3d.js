@@ -635,7 +635,7 @@ function createHudCallouts(stage) {
     const definitions = [
         { label: 'OPEN-BOX INBOUND // BRAND-SOURCED', target: 'coolingCore', offsetX: -156, offsetY: -60 },
         { label: 'A4L INTAKE // SERIAL + POWER TEST', target: 'leftDoor', offsetX: -166, offsetY: 38 },
-        { label: 'GE 1-YR // LG 3-YR WARRANTY', target: 'drumAssembly', offsetX: 34, offsetY: -12 }
+        { label: 'GE 1-YR FACTORY WARRANTY', target: 'drumAssembly', offsetX: 34, offsetY: -12 }
     ];
 
     const callouts = definitions.map((definition) => {

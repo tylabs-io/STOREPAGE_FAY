@@ -8,8 +8,7 @@ export const TOP_BAR_ANNOUNCEMENT = Object.freeze({
 export const LAUNDRY_PROMOTION = Object.freeze({
     label: 'OPEN-BOX WASHERS & DRYERS // $50 OFF EACH UNIT',
     unitDiscountDollars: 50,
-    washerDryerSetDiscount: null,
-    selectSingleWasherBonus: 'Free upgrade to a 3-year warranty on select single washers.'
+    washerDryerSetDiscount: null
 });
 
 export const REFRIGERATOR_PROMOTION = Object.freeze({

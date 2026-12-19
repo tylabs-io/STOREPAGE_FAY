@@ -205,7 +205,7 @@ function itemRow(item, inCategory) {
     }
     if (!inCategory || priced) {
         const warranty = brand === 'GE' ? '1-year GE factory warranty' :
-            brand === 'LG' ? (priced ? '3-year warranty' : '1-year limited store warranty') :
+            brand === 'LG' ? (priced ? 'Ask about warranty coverage for this model.' : '1-year limited store warranty') :
             brand === 'Whirlpool' && condition === 'Brand New' ? (isSet ? 'Factory warranty on both machines' : 'Factory warranty') : '';
         if (warranty) details.append(element('div', warranty, 'stock-coverage'));
     }

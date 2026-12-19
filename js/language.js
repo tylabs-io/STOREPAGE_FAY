@@ -1,5 +1,6 @@
 (() => {
 const messages = {
+  "Ask about warranty coverage for this model.": "Consulta la cobertura de la garant\u00eda de este modelo.",
   "Free water line with refrigerator purchase.": "L\u00ednea de agua gratis al comprar un refrigerador.",
   "Accessories sold separately.": "Los accesorios se venden por separado.",
   "Delivery fees apply. Basic installation requires local delivery and any required parts from our store.": "La entrega tiene costo. La instalaci\u00f3n b\u00e1sica requiere entrega local y las piezas necesarias de nuestra tienda.",
@@ -142,7 +143,7 @@ const messages = {
   "December Holiday & Christmas Sale": "Ofertas navideñas de diciembre",
   "Save over 70% on select refrigerators": "Ahorra más del 70% en refrigeradores seleccionados",
   "Open-box laundry": "Lavadoras y secadoras de caja abierta",
-  "Take $50 off each individual washer or dryer. On select single washers, you can choose a free 3-year warranty upgrade instead of the discount. This is a promotional upgrade.": "Ahorra $50 por cada lavadora o secadora individual. En lavadoras individuales seleccionadas, puedes elegir una ampliación gratuita de la garantía a 3 años en lugar del descuento. Esta ampliación es promocional.",
+  "Take $50 off each individual washer or dryer.": "Ahorra $50 por cada lavadora o secadora individual.",
   "Qualifying refrigerators": "Refrigeradores participantes",
   "Get $100 in store credit toward another item and 50% off an extended warranty plan. Two-door compact and top-freezer models are excluded.": "Recibe $100 de crédito en tienda para otro artículo y un 50% de descuento en un plan de garantía extendida. Se excluyen los modelos compactos de dos puertas y los de congelador superior.",
   "Hookup accessories": "Accesorios de conexión",
