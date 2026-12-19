@@ -81,7 +81,7 @@ function normalizeInventory(rows) {
                 outletPrice,
                 imageUrl: resolveImageUrl(row['Image'], type),
                 warrantyDesc: brand.toUpperCase().includes('GE')
-                    ? '7-Day In-Store Guarantee + 1-Year Official GE Warranty'
+                    ? '7-Day In-Store Guarantee + 1-Year GE AS-IS Warranty'
                     : 'Ask the showroom about coverage for this model.',
                 note: row['Item Note'] || 'Certified 100% mechanically functional and test-bench run inspected.'
             };

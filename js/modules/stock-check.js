@@ -162,8 +162,14 @@ function pairRow({pair,mixed}) {
         const state = quality(part)==='new' ? (es?'nueva':'Brand New') : (es?'caja abierta':'Open Box');
         labels.push(part.model + ' (' + state + ')');
         info.append(element('div',type+' · '+part.model,'stock-description'),element('small',state));
+        if (mixed && brand === 'GE') {
+            const coverage = quality(part)==='new' ? '1-year GE factory warranty' : '1-year GE AS-IS warranty';
+            info.append(element('small',coverage));
+        }
     }
-    if (brand==='GE') info.append(element('small',es?'Ambos equipos tienen 1 año de garantía de GE.':'1-year GE factory warranty on both machines.'));
+    if (brand === 'GE' && !mixed) {
+        info.append(element('small',es ? 'Ambos equipos incluyen una garantía AS-IS de GE de 1 año.' : '1-year GE AS-IS warranty on both machines.'));
+    }
     const link = element('a',es?'Consultar precio del conjunto':'Text for the set price & photos','stock-quote');
     link.href = sms((es?'Hola, ¿me confirman el precio y la disponibilidad del conjunto ':'Hi! Can you confirm the set price and availability for ')+labels.join(' + ')+'?');
     info.append(link);
@@ -204,7 +210,7 @@ function itemRow(item, inCategory) {
         details.append(element('div', 'Open Box', 'stock-condition'));
     }
     if (!inCategory || priced) {
-        const warranty = brand === 'GE' ? '1-year GE factory warranty' :
+        const warranty = brand === 'GE' ? (isOpenBox ? '1-year GE AS-IS warranty' : '1-year GE factory warranty') :
             brand === 'LG' ? (priced ? 'Ask about warranty coverage for this model.' : '1-year limited store warranty') :
             brand === 'Whirlpool' && condition === 'Brand New' ? (isSet ? 'Factory warranty on both machines' : 'Factory warranty') : '';
         if (warranty) details.append(element('div', warranty, 'stock-coverage'));

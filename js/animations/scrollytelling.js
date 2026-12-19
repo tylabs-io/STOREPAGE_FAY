@@ -12,9 +12,9 @@ const PILLARS = [
     {
         metric: '1-YR',
         eyebrow: '02 // WARRANTY SIGNAL',
-        title: 'GE factory warranty.',
-        detail: 'GE appliances include a 1-year manufacturer warranty. Ask about LG coverage by model.',
-        telemetry: 'GE // FACTORY WARRANTY',
+        title: 'GE AS-IS warranty.',
+        detail: 'Open-box GE appliances include a 1-year AS-IS warranty. Ask about LG coverage by model.',
+        telemetry: 'GE // AS-IS WARRANTY',
         accent: '#F59E0B'
     },
     {

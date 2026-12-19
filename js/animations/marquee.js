@@ -1,6 +1,6 @@
 const PROMO_MESSAGES = [
     'Ask about showroom availability',
-    'GE // 1-YR FACTORY WARRANTY',
+    'OPEN-BOX GE // 1-YR AS-IS WARRANTY',
     'LG // ASK ABOUT COVERAGE',
     'SNAP! FINANCE // IN-STORE ONLY • NO CREDIT NEEDED • LOW DOWN PAYMENT • 100-DAY EARLY BUYOUT'
 ];
