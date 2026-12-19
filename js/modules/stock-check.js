@@ -208,6 +208,8 @@ function itemRow(item, inCategory) {
     if (type === 'Refrigerator') details.append(element('small', 'Free water line with refrigerator purchase.'));
     if (isOpenBox) {
         details.append(element('div', 'Open Box', 'stock-condition'));
+        details.append(element('strong', '30%–70% OFF', 'stock-discount'),
+            element('small', 'Savings vary by model and cosmetic condition.'));
     }
     if (!inCategory || priced || brand === 'LG') {
         const warranty = brand === 'GE' ? (isOpenBox ? '1-year GE AS-IS warranty' : '1-year GE factory warranty') :

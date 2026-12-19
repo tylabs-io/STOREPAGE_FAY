@@ -21,6 +21,8 @@ const messages = {
   "All conditions": "Todos los estados",
   "Condition": "Estado",
   "Open Box + Brand New": "Caja abierta + nuevo",
+  "30%–70% OFF": "30%–70% de descuento",
+  "Savings vary by model and cosmetic condition.": "El ahorro varía según el modelo y el estado estético del producto.",
   "Open Box": "Caja abierta",
   "Brand-new appliances": "Electrodomésticos nuevos",
   "View models & prices": "Ver modelos y precios",
