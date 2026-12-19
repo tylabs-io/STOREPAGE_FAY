@@ -194,17 +194,12 @@ function itemRow(item, inCategory) {
         const price = dollars.format(item.salePrice);
         const singles = isSet ? item.components.map(part => dollars.format(part.salePrice) + ' ' + part.type.toLowerCase()).join(' / ') : '';
         details.append(element('div', isSet ? price + ' per pair · ' + singles : price + ' each', 'stock-discount'));
-        const accessory = {
-            'Washer & Dryer Set': 'Free washer hoses and dryer cord. Vent duct excluded.',
-            Washer: 'Free washer hoses.',
-            Dryer: 'Free dryer cord. Vent duct excluded.',
-            'Electric Range': 'Free range cord.'
-        }[type];
-        if (accessory) details.append(element('small', accessory));
-        details.append(element('small', 'Free basic installation with local delivery. Delivery fees apply.'));
+        if (type !== 'Refrigerator') details.append(element('small', 'Accessories sold separately.'));
+        details.append(element('small', 'Delivery fees apply. Basic installation requires local delivery and any required parts from our store.'));
     } else if (Number.isFinite(mapPrice) && mapPrice > 0) {
         details.append(element('div', 'Reference price (MAP) ' + dollars.format(mapPrice), 'reference-price'));
     }
+    if (type === 'Refrigerator') details.append(element('small', 'Free water line with refrigerator purchase.'));
     if (isOpenBox) {
         details.append(element('div', 'Open-box · 40% off or more', 'stock-discount'));
     }
