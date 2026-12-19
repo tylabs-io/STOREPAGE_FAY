@@ -82,6 +82,7 @@ function normalizeInventory(rows) {
                 imageUrl: resolveImageUrl(row['Image'], type),
                 warrantyDesc: brand.toUpperCase().includes('GE')
                     ? '7-Day In-Store Guarantee + 1-Year GE AS-IS Warranty'
+                    : brand.toUpperCase() === 'LG' ? '1-year OnPoint warranty'
                     : 'Ask the showroom about coverage for this model.',
                 note: row['Item Note'] || 'Certified 100% mechanically functional and test-bench run inspected.'
             };

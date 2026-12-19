@@ -13,7 +13,7 @@ const PILLARS = [
         metric: '1-YR',
         eyebrow: '02 // WARRANTY SIGNAL',
         title: 'GE AS-IS warranty.',
-        detail: 'Open-box GE appliances include a 1-year AS-IS warranty. Ask about LG coverage by model.',
+        detail: 'Open-box GE appliances include a 1-year AS-IS warranty. Open-box LG appliances include a 1-year OnPoint warranty. Brand-new LG appliances include LG’s factory warranty.',
         telemetry: 'GE // AS-IS WARRANTY',
         accent: '#F59E0B'
     },

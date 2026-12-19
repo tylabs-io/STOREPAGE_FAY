@@ -209,9 +209,10 @@ function itemRow(item, inCategory) {
     if (isOpenBox) {
         details.append(element('div', 'Open Box', 'stock-condition'));
     }
-    if (!inCategory || priced) {
+    if (!inCategory || priced || brand === 'LG') {
         const warranty = brand === 'GE' ? (isOpenBox ? '1-year GE AS-IS warranty' : '1-year GE factory warranty') :
-            brand === 'LG' ? (priced ? 'Ask about warranty coverage for this model.' : '1-year limited store warranty') :
+            brand === 'LG' && condition === 'Brand New' ? 'LG factory warranty' :
+            brand === 'LG' && isOpenBox ? '1-year OnPoint warranty' :
             brand === 'Whirlpool' && condition === 'Brand New' ? (isSet ? 'Factory warranty on both machines' : 'Factory warranty') : '';
         if (warranty) details.append(element('div', warranty, 'stock-coverage'));
     }
