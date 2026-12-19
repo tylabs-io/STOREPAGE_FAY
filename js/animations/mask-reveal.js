@@ -1,4 +1,4 @@
-const POSTER_SELECTOR = '.spotlight-poster-img[src$="p3.jpg"], .spotlight-poster-img[src$="p2.jpg"]';
+const POSTER_SELECTOR = '.spotlight-poster-img[src$="p2.jpg"]';
 const HIDDEN_CLIP = 'inset(0 100% 0 0)';
 const VISIBLE_CLIP = 'inset(0 0 0 0)';
 

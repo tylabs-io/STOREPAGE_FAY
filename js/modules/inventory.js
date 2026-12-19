@@ -10,9 +10,9 @@ export function resolveImageUrl(rawImage, itemType) {
 
     if (!raw) {
         const type = String(itemType || '').toLowerCase();
-        if (type.includes('ref')) return 'p3.jpg';
+        if (type.includes('ref')) return 'assets/refrigerator-inspection.webp';
         if (type.includes('wash') || type.includes('dry')) return 'p2.jpg';
-        return 'p4.jpg';
+        return 'A4L-STORE-SIGN-2.png';
     }
 
     if (raw.startsWith('http://') || raw.startsWith('https://')) {
@@ -197,7 +197,7 @@ export function createInventoryModule({
                 <article class="product-card">
                     <div class="product-media-wrap">
                         <span class="badge-condition">${escapeHtml(item.conditionLabel)}</span>
-                        <img src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.brand)} ${escapeHtml(item.model)}" loading="lazy" onerror="this.src='p4.jpg'">
+                        <img src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.brand)} ${escapeHtml(item.model)}" loading="lazy" onerror="this.onerror=null;this.src='A4L-STORE-SIGN-2.png'">
                     </div>
                     <div class="product-info-wrap">
                         <div class="brand-meta-row"><span>${escapeHtml(item.brand)}</span><span class="stock-indicator"><span class="stock-dot"></span> In Showroom</span></div>
