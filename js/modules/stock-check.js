@@ -102,7 +102,7 @@ const setType = 'Washer & Dryer Set';
 const matchingModels = [
     ['GFW350SSYWW','GFD35ESSYWW'],
     ['GFW550SSNWW','GFD55ESSNWW'],
-    ['GFW655SSVWW','GFD65ESSVWW'],
+    ['GFW655SSVWW','GFD55ESSNWW'],
     ['GTW485ASWWB','GTD48EASWWB'],
     ['HTW265ASWWW','HTX26EASWWW']
 ];
