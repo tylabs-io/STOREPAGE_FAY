@@ -4,9 +4,9 @@ const CURATOR_PICKS = [
     {
         index: '01',
         label: 'LAUNDRY // OPEN-BOX',
-        title: '$50 off each individual unit',
-        detail: 'Open-box washers and dryers receive $50 OFF per individual unit.',
-        metric: '$50 OFF',
+        title: 'Washers and dryers',
+        detail: 'Ask about individual machines and matching sets.',
+        metric: 'LAUNDRY',
         accent: '#EF4444'
     },
     {
@@ -19,10 +19,10 @@ const CURATOR_PICKS = [
     },
     {
         index: '03',
-        label: 'QUALIFYING FRIDGES // BENEFITS',
-        title: '$100 credit + precision extras',
-        detail: 'Eligible refrigerators include a $100 Store Credit and 50% OFF extended warranty plans. Hookup accessories are sold separately.',
-        metric: '$100 CREDIT',
+        label: 'SHOWROOM // SERVICE',
+        title: 'Warranty coverage',
+        detail: 'Ask about coverage and extended warranty options for your model.',
+        metric: 'WARRANTY',
         accent: '#10B981'
     },
     {
@@ -157,7 +157,7 @@ export function initializeHorizontalScroll() {
         lineHeight: '.94'
     });
     heading.id = 'curator-picks-title';
-    heading.textContent = 'December Holiday Curator Picks';
+    heading.textContent = 'Showroom selection';
 
     const readout = setStyles(document.createElement('output'), {
         color: '#94A3B8',
@@ -180,7 +180,7 @@ export function initializeHorizontalScroll() {
         scrollbarWidth: 'none'
     });
     track.className = 'curator-picks-track';
-    track.setAttribute('aria-label', 'December Holiday Curator Picks');
+    track.setAttribute('aria-label', 'Showroom selection');
     CURATOR_PICKS.forEach((pick) => track.append(createPickCard(pick)));
 
     container.append(eyebrow, header, track);

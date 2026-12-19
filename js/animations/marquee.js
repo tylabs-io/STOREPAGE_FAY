@@ -1,9 +1,7 @@
 const PROMO_MESSAGES = [
-    'DECEMBER CHRISTMAS DEALS // OPEN-BOX LAUNDRY $50 OFF PER UNIT',
     'Ask about showroom availability',
     'GE // 1-YR FACTORY WARRANTY',
     'LG // ASK ABOUT COVERAGE',
-    'QUALIFYING FRIDGES // $100 STORE CREDIT + 50% OFF EXTENDED WARRANTY',
     'SNAP! FINANCE // IN-STORE ONLY • NO CREDIT NEEDED • LOW DOWN PAYMENT • 100-DAY EARLY BUYOUT'
 ];
 
@@ -50,7 +48,7 @@ export function initializePromoMarquee() {
 
     const strip = document.createElement('section');
     strip.className = 'promo-ticker-strip';
-    strip.setAttribute('aria-label', 'December holiday offers, warranties, and financing');
+    strip.setAttribute('aria-label', 'Showroom availability, warranties, and financing');
     Object.assign(strip.style, {
         position: 'relative',
         zIndex: '2',

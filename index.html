@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="./css/stock-browser.css?v=pairs1218">
 <link rel="stylesheet" href="./css/language.css">
     <link rel="stylesheet" href="./css/smart-fit.css">
-<script defer src="./js/language.js?v=warranty1219"></script>
+<script defer src="./js/language.js?v=prices1219"></script>
 </head>
 <body>
 
@@ -44,7 +44,7 @@
 
             <ul class="main-nav-links">
                 <li><a href="#shop-by-category">Starting prices</a></li>
-                <li><a href="#holiday-sale">Holiday offers</a></li>
+                <li><a href="#delivery">Delivery fees</a></li>
                 <li class="nav-mega-menu-trigger" data-live-inventory hidden>
                     <a href="#catalog">Inventory</a>
                     <div class="nav-mega-menu" aria-label="Inventory categories">
@@ -93,7 +93,7 @@
 
             <ul class="mobile-drawer-links">
                 <li><a href="#shop-by-category" onclick="closeMobileDrawer()">Starting prices</a></li>
-                <li><a href="#holiday-sale" onclick="closeMobileDrawer()">Holiday offers</a></li>
+                <li><a href="#delivery" onclick="closeMobileDrawer()">Delivery fees</a></li>
                 <li><a href="#financing" onclick="closeMobileDrawer()">Financing</a></li>
                 <li><a href="#showroom" onclick="closeMobileDrawer()">Visit the showroom</a></li>
             </ul>
@@ -185,7 +185,6 @@
     <section class="journey-shopping" id="shop-by-category" aria-labelledby="journey-shop-title">
         <div class="container">
             <h2 id="journey-shop-title">Showroom starting prices</h2>
-            <p class="section-intro category-savings"><strong>At least 40% off original retail</strong> on open-box appliances, even those with no visible flaws. Savings vary by cosmetic condition.</p>
             <div class="quote-grid">
                 <article class="quote-card" data-stock-type="Refrigerator">
                     <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h14v20H5zM5 15h14M12 2v13M10 7v4m4-4v4M9 17h6"/></svg>
@@ -310,20 +309,8 @@
                 <a></a>
             </div>
         </div>
-        <div class="stock-browser-foot">Open-box discounts vary by condition. Text us for today’s price and photos.</div>
+        <div class="stock-browser-foot">Text us for today’s price and photos.</div>
     </dialog>
-
-    <section class="showroom-offers" id="holiday-sale" aria-labelledby="holiday-sale-title">
-        <div class="container">
-            <p class="offer-season">December Holiday &amp; Christmas Sale</p>
-            <h2 id="holiday-sale-title">Save over 70% on select refrigerators</h2>
-            <div class="offer-details">
-                <article><h3>Open-box laundry</h3><p>Take $50 off each individual washer or dryer.</p></article>
-                <article><h3>Qualifying refrigerators</h3><p>Get $100 in store credit toward another item and 50% off an extended warranty plan. Two-door compact and top-freezer models are excluded.</p></article>
-                <article><h3>Hookup accessories</h3><p>A water line is included with refrigerator purchase. All other accessories cost extra. <a class="quote-link" href="#accessories">See accessory prices</a>.</p></article>
-            </div>
-        </div>
-    </section>
 
     <section class="journey-opening" id="opening" aria-label="From stock to showroom">
         <div class="journey-pin">
@@ -357,7 +344,7 @@
                         <button type="button" aria-label="Chapter 6, Testing"><span>Testing</span></button>
                         <button type="button" aria-label="Chapter 7, Showroom"><span>Showroom</span></button>
                     </nav>
-                    <a class="journey-deals" href="#holiday-sale">Holiday deals</a>
+                    <a class="journey-deals" href="#delivery">Delivery fees</a>
                 </div>
                 <noscript><a class="journey-deals" href="./assets/models/open-box-journey.glb" download>Download the 3D journey</a></noscript>
             </div>
@@ -408,8 +395,7 @@
                             <input type="text" id="liveSearchInput" placeholder="Search model, brand, SKU...">
                         </div>
                         <select class="select-sort" id="sortSelect">
-                            <option value="featured">Featured Deals</option>
-                            <option value="discount">Highest Savings %</option>
+                            <option value="featured">Featured</option>
                             <option value="price-asc">Price: Low to High</option>
                             <option value="price-desc">Price: High to Low</option>
                         </select>
@@ -536,7 +522,7 @@
                     <section id="accessories" aria-labelledby="parts-title">
                         <h3 id="parts-title">Accessory prices</h3>
                         <p>Picking up? No delivery fee. Accessories are optional.</p>
-                        <a class="parts-pdf" href="./assets/accessories/price-guide.pdf?v=parts1219" target="_blank" rel="noopener">
+                        <a class="parts-pdf" href="./assets/accessories/price-guide.pdf?v=prices1219" target="_blank" rel="noopener">
                             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 12h8M8 16h6"/></svg>
                             <span>Price guide &amp; comparisons (PDF)</span>
                         </a>
@@ -553,17 +539,17 @@
                             </tbody>
                         </table>
                         <p class="parts-credit">Example photos from Certified Appliance Accessories via Lowe’s. Actual items may vary.</p>
-                        <h4 class="bundle-heading">Washer &amp; electric dryer bundles</h4>
+                        <h4 class="bundle-heading">Washer &amp; electric dryer accessories</h4>
                         <div class="kit-prices">
                             <div>
                                 <b>Washer hoses + dryer cord + 5 ft vent</b>
-                                <span>Save $4</span>
-                                <strong><small>Bundle total</small>$60</strong>
+                                <span>$25 + $25 + $14</span>
+                                <strong><small>Total</small>$64</strong>
                             </div>
                             <div>
                                 <b>Washer hoses + dryer cord + 8 ft heavy-duty vent</b>
-                                <span>Save $8</span>
-                                <strong><small>Bundle total</small>$70</strong>
+                                <span>$25 + $25 + $28</span>
+                                <strong><small>Total</small>$78</strong>
                             </div>
                         </div>
                     </section>
@@ -718,7 +704,7 @@
                 </div>
 
                 <div style="background: #f8fafc; border: 1px solid var(--color-border); border-radius: var(--radius-sm); padding: 12px; margin-bottom: 18px; font-size: 0.78rem; color: #bacadb;">
-                    🛡️ <strong>No credit card required.</strong> Locks in your unit + applicable December holiday offers for 24 hours.
+                    🛡️ <strong>No credit card required.</strong> Holds your appliance for 24 hours.
                 </div>
 
                 <button type="submit" class="btn-hero-primary" style="width: 100%; justify-content: center;">
@@ -776,7 +762,7 @@
                 <div>
                     <h4 style="color: #ffffff; font-size: 0.95rem; font-weight: 800; margin-bottom: 16px;">Quick Categories</h4>
                     <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px;">
-                        <li><a href="#holiday-sale" style="color: #f87171; font-weight: 700;">December holiday deals</a></li>
+                        <li><a href="#delivery">Delivery fees</a></li>
                         <li><a href="#shop-by-category">Showroom starting prices</a></li>
                         <li><a href="sms:9102246282">Text for a quote</a></li>
                     </ul>
@@ -831,6 +817,6 @@
     </script>
     <script type="module" src="./js/animations/kitchen.js"></script>
     <script type="module" src="./js/main.js"></script>
-    <script type="module" src="./js/modules/stock-check.js?v=warranty1219"></script>
+    <script type="module" src="./js/modules/stock-check.js?v=prices1219"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@ const PILLARS = [
         eyebrow: '01 // SELECT REFRIGERATION',
         title: 'Function-tested appliances.',
         detail: 'Ask our showroom team about available refrigerators.',
-        telemetry: 'RETAIL DELTA // VERIFIED',
+        telemetry: 'FUNCTION TESTED',
         accent: '#EF4444'
     },
     {
@@ -18,11 +18,11 @@ const PILLARS = [
         accent: '#F59E0B'
     },
     {
-        metric: '$100',
+        metric: 'SETUP',
         eyebrow: '03 // DELIVERY INTERFACE',
-        title: 'Installation accessories and refrigerator credit.',
-        detail: 'Hookup accessories are sold separately. Qualifying refrigerators also receive a $100 Store Credit.',
-        telemetry: 'STORE CREDIT // QUALIFYING UNITS',
+        title: 'Installation accessories.',
+        detail: 'Ask which parts are required for your appliance.',
+        telemetry: 'LOCAL DELIVERY',
         accent: '#10B981'
     },
     {

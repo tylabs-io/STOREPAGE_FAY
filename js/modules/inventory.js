@@ -144,7 +144,7 @@ export function createInventoryModule({
 
         ['Refrigerator', 'Washer', 'Dryer', 'Dishwasher'].forEach((category) => {
             const quickPrice = document.getElementById(`quickPrice-${category}`);
-            if (quickPrice) quickPrice.textContent = minimums[category] ? `From $${minimums[category].toLocaleString()}` : 'Top Deals';
+            if (quickPrice) quickPrice.textContent = minimums[category] ? `From $${minimums[category].toLocaleString()}` : 'Check availability';
         });
 
         const refrigeratorSpotlight = document.getElementById('spotlightPrice-Refrigerator');

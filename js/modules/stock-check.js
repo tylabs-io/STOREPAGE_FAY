@@ -201,7 +201,7 @@ function itemRow(item, inCategory) {
     }
     if (type === 'Refrigerator') details.append(element('small', 'Free water line with refrigerator purchase.'));
     if (isOpenBox) {
-        details.append(element('div', 'Open-box · 40% off or more', 'stock-discount'));
+        details.append(element('div', 'Open Box', 'stock-condition'));
     }
     if (!inCategory || priced) {
         const warranty = brand === 'GE' ? '1-year GE factory warranty' :
@@ -401,7 +401,7 @@ for (const card of document.querySelectorAll('[data-stock-type]')) {
         currentType = card.dataset.stockType;
         dialog.dataset.category = currentType;
         footer.textContent = currentType === 'Brand New'
-            ? 'Prices shown are for new appliances. Open-box promotions do not apply.'
+            ? 'Prices shown are for new appliances.'
             : defaultFooter;
         heading.textContent = card.querySelector('h3').textContent;
         refine.value = '';
